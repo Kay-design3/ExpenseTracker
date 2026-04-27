@@ -1,0 +1,50 @@
+[
+  {
+    "id": "e6ec75f5d7",
+    "title": "Salary",
+    "description": "Monthly salary",
+    "type": "income",
+    "amount": 5000,
+    "date": "2026-04-27T21:12:39.867Z"
+  },
+  {
+    "id": "79deb86788",
+    "title": "Food",
+    "description": "Groceries",
+    "type": "expense",
+    "amount": 800,
+    "date": "2026-04-27T21:12:59.347Z"
+  },
+  {
+    "id": "1f0cb3d446",
+    "title": "Freelance",
+    "description": "Website project",
+    "type": "income",
+    "amount": 2000,
+    "date": "2026-04-27T21:13:24.316Z"
+  },
+  {
+    "id": "9c16c47944",
+    "title": "Rent",
+    "description": "Monthly rent",
+    "type": "expense",
+    "amount": 1500,
+    "date": "2026-04-27T21:13:30.520Z"
+  },
+  {
+    "id": "59beeae1f8",
+    "title": "Transport",
+    "description": "Bus fare",
+    "type": "expense",
+    "amount": 300,
+    "date": "2026-04-27T21:13:40.317Z"
+  },
+  {
+    "id": "568804a959",
+    "title": "Salary",
+    "description": "Monthly salary",
+    "type": "income",
+    "amount": 5000,
+    "date": "2026-04-27T21:14:33.688Z"
+  }
+]

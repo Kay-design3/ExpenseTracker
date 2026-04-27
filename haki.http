@@ -1,0 +1,58 @@
+POST http://localhost:3000/tracker?income=5000
+Content-Type: application/json
+
+{
+  "title": "Salary",
+  "description": "Monthly salary"
+}
+
+###
+POST http://localhost:3000/tracker?income=2000
+Content-Type: application/json
+
+{
+  "title": "Freelance",
+  "description": "Website project"
+}
+
+###
+POST http://localhost:3000/tracker?expense=800
+Content-Type: application/json
+
+{
+  "title": "Food",
+  "description": "Groceries"
+}
+
+###
+POST http://localhost:3000/tracker?expense=1500
+Content-Type: application/json
+
+{
+  "title": "Rent",
+  "description": "Monthly rent"
+}
+
+###
+POST http://localhost:3000/tracker?expense=300
+Content-Type: application/json
+
+{
+  "title": "Transport",
+  "description": "Bus fare"
+}
+
+###
+GET http://localhost:3000/tracker/view
+
+
+###
+GET http://localhost:3000/tracker/view?type=income
+
+
+###
+GET http://localhost:3000/tracker/view?type=expense
+
+
+###
+GET http://localhost:3000/tracker/view?type=balance
